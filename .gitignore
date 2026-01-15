@@ -1,0 +1,21 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Runtime / tests ---
+logs/
+*.log
+coverage/
+.nyc_output/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
